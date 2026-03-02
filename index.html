@@ -1,133 +1,137 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>c2988088974 Unified Interface</title>
+<lang="en">
 
-<style>
-/* Global Reset */
-* {
-  box-sizing: border-box;
-}
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>c2988088974 Unified Interface</title>
 
-html, body {
-  margin: 0;
-  padding: 0;
-  width: 100%;
-  height: 100%;
-  overflow: visible;
-  background: black;
-  color: white;
-  font-family: Arial, sans-serif;
-  text-align: center;
-}
+    <style>
+      /* Global Reset */
+      * {
+        box-sizing: border-box;
+      }
 
-/* Fragmented Styles */
-.r-brightness {
-  border-radius: 10px;
-  filter: brightness(1.0);
-  margin: 0px 0;
-}
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        width: 100%;
+        height: 100%;
+        overflow: visible;
+        background: black;
+        color: white;
+        font-family: Arial, sans-serif;
+        text-align: center;
+      }
 
-.is-user.received {
-  font-weight: normal;
-  margin-right: 0.5rem;
-}
+      /* Fragmented Styles */
+      .r-brightness {
+        border-radius: 10px;
+        filter: brightness(1.0);
+        margin: 0px 0;
+      }
 
-.sfw-ep-container {
-  padding: 0;
-  margin: 10px 0;
-}
+      .is-user.received {
+        font-weight: normal;
+        margin-right: 0.5rem;
+      }
 
-.drawer-overlay .inner-container {
-  font-weight: lighter;
-  margin: 0px 0;
-}
+      .sfw-ep-container {
+        padding: 0;
+        margin: 10px 0;
+      }
 
-.tn-secondary {
-  font-style: italic;
-  margin: 0px 0;
-}
+      .drawer-overlay .inner-container {
+        font-weight: lighter;
+        margin: 0px 0;
+      }
 
-/* Buttons fully enabled */
-button {
-  pointer-events: auto;
-  opacity: 1;
-  cursor: pointer;
-  margin: 0px;
-  padding: 8px 16px;
-  background-color: #131;
-  color: white;
-  border: 1px solid #14;
-  border-radius: 4px;
-}
-button:hover {
-  background-color: #131;
-}
+      .tn-secondary {
+        font-style: italic;
+        margin: 0px 0;
+      }
 
-/* Restore visible rendering for main containers */
-.nav-content-container,
-.nav-inline-icon,
-.image-viewer,
-.zone-content,
-.drawer-overlay,
-.inner-container,
-.app-modal-overlay,
-.app-image-viewer-button {
-  display: block;
-  visibility: visible;
-  opacity: 1;
-  overflow: visible;
-}
-</style>
-</head>
+      /* Buttons fully enabled */
+      button {
+        pointer-events: auto;
+        opacity: 1;
+        cursor: pointer;
+        margin: 0px;
+        padding: 8px 16px;
+        background-color: #131;
+        color: white;
+        border: 1px solid #14;
+        border-radius: 4px;
+      }
 
-<body>
+      button:hover {
+        background-color: #131;
+      }
 
-<div id="window" data-width="640" data-height="480" data-wordwrap="true" data-loop="true" data-bgcolor="black">
+      /* Restore visible rendering for main containers */
+      .nav-content-container,
+      .nav-inline-icon,
+      .image-viewer,
+      .zone-content,
+      .drawer-overlay,
+      .inner-container,
+      .app-modal-overlay,
+      .app-image-viewer-button {
+        display: block;
+        visibility: visible;
+        opacity: 1;
+        overflow: visible;
+      }
+    </style>
+  </head>
 
-  <div class="r-brightness is-user received">
-    r(20px) brightness(.5)
-  </div>
+  <body>
 
-  <div class="sfw-ep-container">
-    -1rem; margin-right: -0.5rem
-  </div>
+    <div id="window" data-width="640" data-height="480" data-wordwrap="true" data-loop="true" data-bgcolor="black">
 
-  <div class="drawer-overlay">
-    <div class="inner-container">
-      -c2988088974
+      <div class="r-brightness is-user received">
+        r(20px) brightness(.5)
+      </div>
+
+      <div class="sfw-ep-container">
+        -1rem; margin-right: -0.5rem
+      </div>
+
+      <div class="drawer-overlay">
+        <div class="inner-container">
+          -c2988088974
+        </div>
+      </div>
+
+      <div class="tn-secondary">
+        c2988088974]{font-weight:lighter} tn.secondary
+      </div>
+
+      <!-- Unified interactive block -->
+      <div class="nav-content-container">
+        <div class="nav-inline-icon">
+          <button>Click</button>
+        </div>
+      </div>
+
+      <div style="width:100%; height:100%;"></div>
+      <div></div>
+
+      <div id="image-viewer-modul" class="image-viewer"></div>
+
+      <div>
+        <div></div>
+      </div>
+
+      <button>Button</button>
+
+      <div class="app-image-viewer-button" data-row-container="true"></div>
+
+      <div class="app-modal-overlay"></div>
+
     </div>
-  </div>
 
-  <div class="tn-secondary">
-    c2988088974]{font-weight:lighter} tn.secondary
-  </div>
+  </body>
 
-  <!-- Unified interactive block -->
-  <div class="nav-content-container">
-    <div class="nav-inline-icon">
-      <button>Click</button>
-    </div>
-  </div>
-
-  <div style="width:100%; height:100%;"></div>
-  <div></div>
-
-  <div id="image-viewer-modul" class="image-viewer"></div>
-
-  <div>
-    <div></div>
-  </div>
-
-  <button>Button</button>
-
-  <div class="app-image-viewer-button" data-row-container="true"></div>
-
-  <div class="app-modal-overlay"></div>
-
-</div>
-
-</body>
-</html>
+  </html>
