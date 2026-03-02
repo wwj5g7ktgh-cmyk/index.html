@@ -20,12 +20,14 @@ html, body {
   background: black;
   color: white;
   font-family: Arial, sans-serif;
+  text-align: center;
 }
 
-/* Simulated content styles */
+/* Fragment styles */
 .r-brightness {
   border-radius: 20px;
   filter: brightness(0.5);
+  margin: 10px 0;
 }
 
 .is-user.received {
@@ -35,17 +37,20 @@ html, body {
 
 .sfw-ep-container {
   padding: 0;
+  margin: 10px 0;
 }
 
 .drawer-overlay .inner-container {
   font-weight: lighter;
+  margin: 10px 0;
 }
 
 .tn-secondary {
   font-style: italic;
+  margin: 10px 0;
 }
 
-/* Buttons enabled */
+/* Buttons fully enabled */
 button {
   pointer-events: auto;
   opacity: 1;
@@ -60,14 +65,28 @@ button {
 button:hover {
   background-color: #444;
 }
+
+/* Restore visible rendering for main containers */
+.nav-content-container,
+.nav-inline-icon,
+.image-viewer,
+.zone-content,
+.drawer-overlay,
+.inner-container,
+.app-modal-overlay,
+.app-image-viewer-button {
+  display: block;
+  visibility: visible;
+  opacity: 1;
+  overflow: visible;
+}
 </style>
 </head>
 
 <body>
 
-<div id="window" style="text-align:center;">
+<div id="window" data-width="640" data-height="480" data-wordwrap="true" data-loop="true" data-bgcolor="black">
 
-  <!-- Styled fragments -->
   <div class="r-brightness is-user received">
     r(20px) brightness(.5)
   </div>
@@ -86,9 +105,27 @@ button:hover {
     c2988088974]{font-weight:lighter} tn.secondary
   </div>
 
-  <!-- Buttons -->
-  <button>Click</button>
+  <!-- Unified interactive block -->
+  <div class="nav-content-container">
+    <div class="nav-inline-icon">
+      <button>Click</button>
+    </div>
+  </div>
+
+  <div style="width:100%; height:100%;"></div>
+  <div></div>
+
+  <div id="image-viewer-modul" class="image-viewer"></div>
+
+  <div>
+    <div></div>
+  </div>
+
   <button>Button</button>
+
+  <div class="app-image-viewer-button" data-row-container="true"></div>
+
+  <div class="app-modal-overlay"></div>
 
 </div>
 
